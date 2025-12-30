@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <title>AI Quote Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Quote Generator</h1>
+        <form method="POST" >
+            <input type="text"  name="topic" placeholder="Enter topic"required>
+            <button type="submit">Generate Quote</button>
+        </form>
+        <div class ="qoute-box">
+            <ul>
+                {% for q  in quotes %}
+                    <li>{{q}}</li>
+                {% endfor %}
+            </ul>
+        </div>
+    
+</body>
+</html>
